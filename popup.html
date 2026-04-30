@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Codeforces Username Hider</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Codeforces Username Hider</h1>
+    <p class="subtitle">Hides your handle and submission IDs across codeforces.com.</p>
+  </header>
+
+  <main>
+    <div id="permBox" class="perm-box" hidden>
+      <p class="perm-msg">
+        Firefox needs your permission to run on <strong>codeforces.com</strong>.
+        Click below to grant access — nothing else changes.
+      </p>
+      <button id="grantPerm" type="button" class="grant">
+        Allow access to codeforces.com
+      </button>
+    </div>
+
+    <label class="field">
+      <span class="label">Your Codeforces handle</span>
+      <input id="username" type="text" autocomplete="off" autocapitalize="off"
+             autocorrect="off" spellcheck="false" placeholder="e.g. tourist">
+    </label>
+
+    <label class="check">
+      <input id="enabled" type="checkbox" checked>
+      <span>Enabled</span>
+    </label>
+
+    <label class="check">
+      <input id="maskUrl" type="checkbox" checked>
+      <span>Also rewrite the URL bar</span>
+    </label>
+
+    <div class="actions">
+      <button id="save" type="button">Save</button>
+      <span id="status" class="status" aria-live="polite"></span>
+    </div>
+
+    <p class="hint">
+      After saving, open Codeforces tabs reload automatically. Manually
+      refreshing a masked URL may 404 — open codeforces.com first, then
+      navigate from there.
+    </p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
