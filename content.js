@@ -1,5 +1,5 @@
 /*
- * Codeforces Username Hider — content script.
+ * Codeforces Username Hider - content script.
  *
  * Replaces every visible occurrence of the configured username with "***",
  * masks submission IDs (while keeping the link clickable), and rewrites the
@@ -37,7 +37,7 @@
 
   // ---- anti-flicker ------------------------------------------------------
   // Hide the page until we've done the first masking pass so the user never
-  // sees their real username. We always remove this style — even on errors —
+  // sees their real username. We always remove this style - even on errors -
   // so the page is never left blank.
   var antiFlickerStyle = null;
   function applyAntiFlicker() {
@@ -172,7 +172,7 @@
     if (a.dataset && a.dataset.cfHidden === "submission") return;
     var text = a.textContent;
     if (!text) return;
-    // Only rewrite if the link is just a number (the submission ID) — never
+    // Only rewrite if the link is just a number (the submission ID) - never
     // overwrite richer link content like "View submission".
     if (/^\s*\d+\s*$/.test(text)) {
       a.textContent = MASK;
@@ -347,7 +347,7 @@
     getConfig().then(function (cfg) {
       cachedConfig = cfg;
       if (!cfg || cfg.enabled === false || !cfg.username || !String(cfg.username).trim()) {
-        // No username configured — bail out without altering the page.
+        // No username configured - bail out without altering the page.
         removeAntiFlicker();
         return;
       }
@@ -365,7 +365,7 @@
           // 3. Watch for future mutations.
           startObserver();
 
-          // 4. Safety re-passes — some Codeforces widgets (rating change,
+          // 4. Safety re-passes - some Codeforces widgets (rating change,
           //    standings) replace large chunks of DOM after load.
           if (document.readyState === "loading") {
             document.addEventListener("DOMContentLoaded", function () {

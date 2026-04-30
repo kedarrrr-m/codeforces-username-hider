@@ -12,7 +12,7 @@ account.
   comments, standings, blog posts, the page `<title>`, tooltips, etc.).
 - Masks numeric submission IDs (e.g. on a problem's *My submissions* widget,
   in submission lists, in submission status pages) **without breaking the
-  link** &mdash; clicking still takes you to the real submission.
+  link** - clicking still takes you to the real submission.
 - Rewrites the URL bar so paths like `/profile/your_handle`,
   `/submissions/your_handle`, `/contests/with/your_handle`, and
   `/contest/X/submission/Y` show as `/profile/***`, `/submission/***`, etc.
@@ -26,7 +26,7 @@ Only what is strictly required:
 | Permission | Why |
 | --- | --- |
 | `storage` | Persist your handle and toggles locally. |
-| `host_permissions: codeforces.com` | Run the content script *only* on Codeforces &mdash; no other site can see this extension. |
+| `host_permissions: codeforces.com` | Run the content script *only* on Codeforces - no other site can see this extension. |
 
 The extension has **no background page**, **no remote network calls**, and
 **no analytics**. Everything is local.
@@ -47,7 +47,7 @@ The extension has **no background page**, **no remote network calls**, and
 2. Click **Load Temporary Add-on...** and pick the `manifest.json` in this
    folder.
 3. Click the toolbar icon. **Firefox will show a red "Allow access to
-   codeforces.com" banner** &mdash; click it and accept. (Firefox MV3 makes
+   codeforces.com" banner** - click it and accept. (Firefox MV3 makes
    host permissions opt-in even when declared in the manifest, so without
    this step the content script never runs.)
 4. Type your handle, hit **Save**.
@@ -58,7 +58,7 @@ The extension has **no background page**, **no remote network calls**, and
 > on **Access your data for sites in the codeforces.com domain**.
 
 > Temporary add-ons are unloaded when Firefox closes. To install
-> persistently, the add-on has to be signed by Mozilla &mdash; you can submit
+> persistently, the add-on has to be signed by Mozilla - you can submit
 > it via [addons.mozilla.org](https://addons.mozilla.org/) or use Firefox
 > Developer Edition / Nightly with `xpinstall.signatures.required = false`.
 
@@ -101,4 +101,4 @@ icons/          extension icons (16 / 32 / 48 / 128 px)
 
 ## License
 
-MIT &mdash; see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).

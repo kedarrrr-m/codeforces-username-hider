@@ -1,5 +1,5 @@
 /*
- * Codeforces Username Hider — popup script.
+ * Codeforces Username Hider - popup script.
  *
  * Reads/writes a single { username, enabled, maskUrl } record in
  * chrome.storage.local. Nothing is sent over the network.
@@ -110,7 +110,7 @@
   // ---- host permission flow (Firefox MV3 requires explicit grant) -------
   function checkPermissions() {
     if (!api || !api.permissions || !api.permissions.contains) {
-      // Permissions API unavailable — assume Chrome where host_permissions
+      // Permissions API unavailable - assume Chrome where host_permissions
       // are granted at install time.
       $permBox.hidden = true;
       return Promise.resolve(true);
